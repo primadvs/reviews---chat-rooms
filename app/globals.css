@@ -1,0 +1,204 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ *
+   RentRant — design tokens
+   Derived from the app: warm paper, torn white cards, black ink,
+   Ranty yellow, lime highlighter, red accent. No gradients, no purple.
+ * ------------------------------------------------------------------ */
+:root {
+  --paper:      #ecebe7;   /* warm light-grey ground */
+  --paper-deep: #e3e1da;   /* slightly deeper panel */
+  --card:       #ffffff;   /* torn paper surface */
+  --ink:        #16150f;   /* near-black, warm */
+  --ink-soft:   #403f37;   /* body copy */
+  --muted:      #6f6d63;   /* captions (large text only) */
+  --yellow:     #ffc72c;   /* Ranty / brand */
+  --yellow-deep:#f2a900;   /* yellow shadow */
+  --lime:       #cfe045;   /* highlighter accent */
+  --red:        #e23b2e;   /* accent, used sparingly */
+  --line:       #16150f;   /* hairline / box borders */
+}
+
+@theme inline {
+  --color-paper:      var(--paper);
+  --color-paper-deep: var(--paper-deep);
+  --color-card:       var(--card);
+  --color-ink:        var(--ink);
+  --color-ink-soft:   var(--ink-soft);
+  --color-muted:      var(--muted);
+  --color-yellow:     var(--yellow);
+  --color-yellow-deep:var(--yellow-deep);
+  --color-lime:       var(--lime);
+  --color-red:        var(--red);
+
+  --font-display: var(--font-bagel), "Arial Black", sans-serif;
+  --font-sans:    var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
+  --font-mono:    var(--font-space-mono), ui-monospace, monospace;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Display type: tighten the groovy face so it reads as set, not default */
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 0.98;
+}
+
+/* Mono micro-label — the "HOW IT WENT" / "SEARCH ADDRESS" treatment */
+.eyebrow {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+/* ---- Signature 1: number-plate boxed label -------------------------- */
+.plate {
+  display: inline-flex;
+  align-items: center;
+  border: 2.5px solid var(--line);
+  border-radius: 7px;
+  padding: 0.18em 0.5em;
+  font-weight: 800;
+  line-height: 1;
+  background: var(--card);
+  color: var(--ink);
+}
+
+/* ---- Signature 2: marker highlighter swipe -------------------------- */
+.marker {
+  background: var(--lime);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding: 0.05em 0.28em;
+  /* uneven marker edges */
+  border-radius: 0.6em 0.3em 0.5em 0.35em;
+  transform: rotate(-0.6deg);
+  display: inline-block;
+}
+
+/* ---- Signature 3: hand-torn paper card ------------------------------ *
+   A white panel whose edges are roughened by an SVG displacement filter
+   on a ::before layer, so the content stays crisp on top.                */
+.torn {
+  position: relative;
+  background: transparent;
+  isolation: isolate;
+}
+.torn::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  background: var(--card);
+  filter: url(#rr-rough);
+  z-index: -1;
+}
+.torn--paper::before { background: var(--paper); }
+.torn--ink::before   { background: var(--ink); }
+.torn--yellow::before{ background: var(--yellow); }
+
+/* For large hero cards, a touch more roughness via a second variant */
+.torn-soft::before { inset: -3px; }
+
+/* ---- Buttons -------------------------------------------------------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  line-height: 1;
+  padding: 0.95rem 1.5rem;
+  border-radius: 10px;
+  border: 2.5px solid var(--ink);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+  cursor: pointer;
+  text-align: center;
+}
+.btn-primary {
+  background: var(--ink);
+  color: #fff;
+  box-shadow: 4px 4px 0 0 var(--yellow-deep);
+}
+.btn-primary:hover { transform: translate(-1px, -1px); box-shadow: 6px 6px 0 0 var(--yellow-deep); }
+.btn-primary:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 0 var(--yellow-deep); }
+
+.btn-yellow {
+  background: var(--yellow);
+  color: var(--ink);
+  box-shadow: 4px 4px 0 0 var(--ink);
+}
+.btn-yellow:hover { transform: translate(-1px, -1px); box-shadow: 6px 6px 0 0 var(--ink); }
+.btn-yellow:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 0 var(--ink); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink);
+}
+.btn-ghost:hover { background: var(--ink); color: #fff; }
+
+/* ---- Focus ---------------------------------------------------------- */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---- Layout helpers ------------------------------------------------- */
+.wrap { width: 100%; max-width: 1180px; margin-inline: auto; padding-inline: 20px; }
+.hairline { border-bottom: 2px solid var(--ink); }
+
+/* ---- Motion: one considered load reveal ----------------------------- */
+@keyframes rr-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+/* Pure-CSS entrance — no JS, so content can never get stuck hidden. Fonts use
+   metric-matched fallbacks (see layout.tsx), so the swap to Bagel/Hanken
+   doesn't shift layout: the brand fades in once and never jumps. */
+.rise { animation: rr-rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.rise-1 { animation-delay: 0.05s; }
+.rise-2 { animation-delay: 0.14s; }
+.rise-3 { animation-delay: 0.23s; }
+.rise-4 { animation-delay: 0.32s; }
+
+@keyframes rr-bob {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50%      { transform: translateY(-8px) rotate(1.5deg); }
+}
+.bob { animation: rr-bob 3.2s ease-in-out infinite; }
+
+/* Retro messenger "buzz" nudge */
+@keyframes rr-buzz {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-4px, 2px); }
+  40% { transform: translate(4px, -2px); }
+  60% { transform: translate(-3px, -2px); }
+  80% { transform: translate(3px, 2px); }
+}
+.buzzing { animation: rr-buzz 0.4s linear; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rise, .bob, .buzzing { animation: none; }
+  .btn { transition: none; }
+  * { scroll-behavior: auto !important; }
+}
