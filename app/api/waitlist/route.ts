@@ -103,8 +103,15 @@ async function persist(record: Record): Promise<void> {
     return;
   }
 
-  // Dev fallback — append one JSON object per line. Local only; Vercel's
-  // filesystem is read-only, so configure Supabase or a webhook for production.
+  // Production must have a real store — hosts like Vercel have a read-only
+  // filesystem, so refuse rather than silently lose signups.
+  if (process.env.NODE_ENV === "production") {
+    throw new Error(
+      "No waitlist store configured. Set SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY (or WAITLIST_WEBHOOK_URL)."
+    );
+  }
+
+  // Dev fallback — append one JSON object per line (local only).
   const dir = path.join(process.cwd(), ".data");
   await fs.mkdir(dir, { recursive: true });
   await fs.appendFile(path.join(dir, "waitlist.jsonl"), JSON.stringify(record) + "\n", "utf8");
