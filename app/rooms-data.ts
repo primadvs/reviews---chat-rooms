@@ -8,51 +8,38 @@ export type Msg = {
 export type Room = {
   id: string;
   name: string;
-  group: "Cities" | "Topics" | "Buildings";
+  group: "Cities" | "Topics";
   members: number;
   online: number;
   status: string;
   messages: Msg[];
 };
 
-export const GROUP_ORDER: Room["group"][] = ["Cities", "Topics", "Buildings"];
+export const GROUP_ORDER: Room["group"][] = ["Cities", "Topics"];
 
 export const ROOMS: Room[] = [
   // ---------------- CITIES ----------------
   {
-    id: "london-e8",
-    name: "London · E8 (Hackney)",
+    id: "london",
+    name: "London",
     group: "Cities",
-    members: 148,
-    online: 12,
+    members: 224,
+    online: 26,
     status: "damp season is upon us",
     messages: [
       { user: "mouldwatch_e8", time: "19:02", text: "new tenant in the Wilton Way block? check the bathroom ceiling BEFORE you sign." },
       { user: "bethnalbex", time: "19:03", text: "can confirm. mine had a colony with its own postcode." },
       { user: "deposit_survivor", time: "19:06", text: "landlord on that road kept £600 for 'deep cleaning'. flat was spotless. fought it, won.", tag: "deposit-goblin" },
-      { user: "ranty_fan99", time: "19:08", text: "is the agent on Graham Rd actually legit or" },
+      { user: "brixtonbecca", time: "19:08", text: "anyone else's 'luxury' flat have exactly one working hob ring" },
       { user: "coldflat_craig", time: "19:09", text: "ask for the gas safety cert and watch them suddenly go on holiday" },
     ],
   },
   {
-    id: "london-sw9",
-    name: "London · SW9 (Brixton)",
+    id: "manchester",
+    name: "Manchester",
     group: "Cities",
     members: 96,
-    online: 7,
-    status: "rent went up again, didn't it",
-    messages: [
-      { user: "notyourmate_sw9", time: "18:40", text: "anyone else's 'luxury' flat have one working hob ring" },
-      { user: "brixtonbecca", time: "18:44", text: "mine has a wine fridge and no oven. priorities." },
-      { user: "skintandproud", time: "18:51", text: "landlord raised it £250/mo 'to match the market'. the market is a scam." },
-    ],
-  },
-  {
-    id: "manchester-m1",
-    name: "Manchester · M1",
-    group: "Cities",
-    members: 73,
-    online: 5,
+    online: 9,
     status: "new builds, same old agents",
     messages: [
       { user: "ancoats_amir", time: "20:11", text: "that new tower by the canal — service charge is more than my student loan" },
@@ -60,11 +47,11 @@ export const ROOMS: Room[] = [
     ],
   },
   {
-    id: "edinburgh-leith",
-    name: "Edinburgh · Leith",
+    id: "edinburgh",
+    name: "Edinburgh",
     group: "Cities",
-    members: 54,
-    online: 3,
+    members: 61,
+    online: 4,
     status: "quiet-ish tonight",
     messages: [
       { user: "leithlass", time: "17:30", text: "landlord actually fixed the heating within 24h. posting here because I'm in shock." },
@@ -72,14 +59,27 @@ export const ROOMS: Room[] = [
     ],
   },
   {
-    id: "bristol-bs5",
-    name: "Bristol · BS5 (Easton)",
+    id: "bristol",
+    name: "Bristol",
     group: "Cities",
-    members: 41,
-    online: 2,
+    members: 47,
+    online: 3,
     status: "be the first to say something",
     messages: [
       { user: "eastoned", time: "16:02", text: "anyone renting near Stapleton Rd? thinking of a viewing sat." },
+    ],
+  },
+  {
+    id: "liverpool",
+    name: "Liverpool",
+    group: "Cities",
+    members: 42,
+    online: 3,
+    status: "actually... some decent ones here?",
+    messages: [
+      { user: "gratefultenant", time: "13:55", text: "deposit back in 3 days, handwritten good-luck note, reference written properly. the unicorn exists.", tag: "perfect-landlord" },
+      { user: "sceptical_sid", time: "13:58", text: "waiting for the catch…" },
+      { user: "gratefultenant", time: "14:00", text: "there wasn't one. still suspicious tbh." },
     ],
   },
 
@@ -144,44 +144,6 @@ export const ROOMS: Room[] = [
     messages: [
       { user: "deadline_dani", time: "18:15", text: "need a 1-bed in N/E London by the 1st. send me your leads before I lose it" },
       { user: "earlybird_ed", time: "18:17", text: "check the room for the actual address and read the rant first. saved me twice." },
-    ],
-  },
-
-  // ---------------- BUILDINGS ----------------
-  {
-    id: "harley-55",
-    name: "55 Harley St, W1G",
-    group: "Buildings",
-    members: 9,
-    online: 1,
-    status: "the cult flat",
-    messages: [
-      { user: "ex_tenant_flatA", time: "15:20", text: "the lease genuinely said rent was due on the 32nd of each month. I have the screenshots.", tag: "clause-clown" },
-      { user: "survivor_flatC", time: "15:41", text: "did yours also ban 'loud breathing after 10pm' or was that just me" },
-    ],
-  },
-  {
-    id: "mary-place",
-    name: "Mary Place, W11",
-    group: "Buildings",
-    members: 6,
-    online: 0,
-    status: "deposit goblin confirmed sighting",
-    messages: [
-      { user: "w11_wanderer", time: "12:03", text: "kept my whole deposit for 'microscopic dust'. took him to court. got it all back.", tag: "deposit-goblin" },
-    ],
-  },
-  {
-    id: "bold-st",
-    name: "60 Bold St, L1",
-    group: "Buildings",
-    members: 5,
-    online: 2,
-    status: "actually... lovely??",
-    messages: [
-      { user: "gratefultenant", time: "13:55", text: "deposit back in 3 days, handwritten good-luck note, reference written properly. the unicorn exists.", tag: "perfect-landlord" },
-      { user: "sceptical_sid", time: "13:58", text: "waiting for the catch…", },
-      { user: "gratefultenant", time: "14:00", text: "there wasn't one. still suspicious tbh." },
     ],
   },
 ];
