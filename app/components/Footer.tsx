@@ -34,6 +34,9 @@ export default function Footer() {
             <Link href="/rooms" className="text-white/80 hover:text-yellow font-semibold">
               Rooms
             </Link>
+            <Link href="/for-landlords" className="text-white/80 hover:text-yellow font-semibold">
+              For landlords
+            </Link>
             <Link href="/about" className="text-white/80 hover:text-yellow font-semibold">
               About
             </Link>

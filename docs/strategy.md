@@ -198,7 +198,37 @@ Per-campus **density** (% of renting students signed up), reviews per property, 
 
 ---
 
-## 5. Recommended next 3 moves
-1. **Add a "which university?" field to the waitlist** on the current site — let real demand pick your beachhead before you build anything else.
-2. **Draft the single-campus MVP spec** (auth + wall + rooms + moderation) scoped to one university.
-3. **Talk to one solicitor** about the defamation/takedown model *before* any user-generated content goes live — it shapes the product.
+## 5. Plan B — the two-sided trust layer (how it makes money)
+RentRant isn't only a place to be *informed*. The bigger model is a **two-sided marketplace**: good landlords/agents **pay a small fee to advertise**, tenants are **matched to the right landlord**, and **verified tenant reviews are the thing that makes a listing credible.**
+
+### The model
+- **Tenants: free.** Read reviews, join rooms, find well-reviewed places.
+- **Landlords/agents: pay** to list/advertise and reach tenants — and their **reputation (real reviews) *is* their advertising.**
+- **Matching:** tenants find landlords with proven track records; good landlords attract good tenants.
+
+### Why it's differentiated
+Rightmove / SpareRoom / OpenRent have listings but **no trusted tenant-reputation layer**. RentRant's wedge = **listings backed by verified tenant reviews + matching.** Nobody owns "the trust layer for renting."
+
+### Revenue
+- A small **listing / advertising fee** per landlord/agent (subscription or per-listing).
+- Later: featured placement, verified-landlord badges, agent tools. **Tenants always free.**
+- A validated marketplace is itself the **bootstrapping case** — revenue before any app or funding.
+
+### The non-negotiable: firewall reviews from ad money
+Landlords must **never** be able to pay to remove, bury, or buy reviews. The instant users suspect money moves reviews, the trust — your entire moat — is gone. Keep reviews independent, and say so loudly. (This also matters legally.)
+
+### Tone resolves cleanly
+Stay tenant-first. **Villains get the rants; good landlords get the customers** — "prove you're one of the good ones and tenants will come to you." Two-sided, not contradictory.
+
+### What this changes in the plan
+- **Second audience / channels:** landlords & agents become a target too — which is where **Nextdoor, local Facebook groups, and landlord/agent forums** earn a place (for recruiting *advertisers*, not tenants).
+- **Validation:** capture **both sides** on the waitlist (add a "Landlord / Agent" option) to measure advertiser demand alongside tenant demand from day one.
+- **Liquidity:** the campus/area-density strategy still applies — matching needs enough tenants **and** enough listed landlords in one place, so seed both per beachhead.
+
+---
+
+## 6. Recommended next moves
+1. **Collect waitlist demand by university** (live now) — let real signups pick your beachhead.
+2. **Add a "Landlord / Agent" option to the waitlist** — start measuring the Plan B advertiser side immediately.
+3. **Draft the single-campus MVP spec** (auth + wall + rooms + moderation) scoped to one university.
+4. **Talk to one solicitor** about the defamation/takedown model — *and* the review-vs-paid-advertising firewall — before any user content or paid listings go live.
