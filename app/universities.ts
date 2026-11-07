@@ -1,6 +1,6 @@
 // Curated list of major UK universities for the waitlist combobox.
 // Keeping it a constrained list (with a free-text fallback) means the demand
-// data stays tally-able — you can actually count which campus wants it most.
+// data stays tally-able - you can actually count which campus wants it most.
 export const UNIVERSITIES: string[] = [
   "University of Aberdeen",
   "Aberystwyth University",

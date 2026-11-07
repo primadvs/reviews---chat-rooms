@@ -5,7 +5,7 @@ import ReviewCard from "../components/ReviewCard";
 import { ARCHETYPES, REVIEWS } from "../data";
 
 export const metadata: Metadata = {
-  title: "How it works — RentRant",
+  title: "How it works · RentRant",
   description:
     "Look up an address, read past tenants' reviews, and leave your own. Here's exactly how RentRant works, for readers and ranters alike.",
 };
@@ -14,7 +14,7 @@ const readerSteps = [
   {
     n: "1",
     t: "Search the address",
-    d: "Street, flat number or postcode — whatever you've got. We match it to the exact property, not just the street.",
+    d: "Street, flat number or postcode, whatever you've got. We match it to the exact property, not just the street.",
   },
   {
     n: "2",
@@ -24,7 +24,7 @@ const readerSteps = [
   {
     n: "3",
     t: "Decide with your eyes open",
-    d: "Sign, negotiate, or walk away — knowing what the brochure and the agent were never going to tell you.",
+    d: "Sign, negotiate, or walk away, knowing what the brochure and the agent were never going to tell you.",
   },
 ];
 
@@ -134,7 +134,7 @@ export default function HowItWorks() {
             </p>
             <ul className="mt-6 space-y-3">
               {[
-                "Pinned to the exact property — flat number and all",
+                "Pinned to the exact property, flat number and all",
                 "A landlord type so you know the pattern instantly",
                 "The whole story, written by someone who lived there",
               ].map((t) => (

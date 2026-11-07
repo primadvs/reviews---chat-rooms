@@ -21,8 +21,19 @@ export default function Home() {
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-ink-soft max-w-xl rise rise-3">
               Look up any address and read what the last tenants actually went
-              through — the deposit games, the phantom repairs, the genuinely
+              through. The deposit games, the phantom repairs, the genuinely
               lovely ones. Then leave your own landlord the review they earned.
+            </p>
+            <p className="mt-4 text-base sm:text-lg text-ink-soft max-w-xl rise rise-3">
+              Renting, or renting it out?{" "}
+              <Link
+                href="/rooms"
+                className="font-semibold text-ink underline decoration-yellow decoration-[3px] underline-offset-2 hover:decoration-ink"
+              >
+                The Rooms
+              </Link>{" "}
+              are open to both sides. Tenants and landlords at the same table.
+              Reviews stay tenants-only.
             </p>
 
             <div className="mt-8 max-w-xl rise rise-4">
@@ -69,7 +80,7 @@ export default function Home() {
             {
               n: "2",
               t: "Read the rants",
-              d: "Real reviews from people who actually lived there — the repairs, the deposit, the clauses, the vibe.",
+              d: "Real reviews from people who actually lived there. The repairs, the deposit, the clauses, the vibe.",
             },
             {
               n: "3",
@@ -100,7 +111,7 @@ export default function Home() {
             </h2>
             <p className="mt-4 text-lg text-ink-soft">
               Every landlord gets sorted into a type. It&apos;s the fastest way
-              to know what you&apos;re walking into — and the most satisfying way
+              to know what you&apos;re walking into. And the most satisfying way
               to file a complaint.
             </p>
           </div>
@@ -158,7 +169,7 @@ export default function Home() {
                 Be first on your campus.
               </h2>
               <p className="mt-4 text-lg text-ink/80">
-                RentRant opens one area at a time — starting where the most
+                RentRant opens one area at a time, starting where the most
                 renters are waiting. Tell us where you rent and we&apos;ll bring
                 it to you first. Free for tenants, always.
               </p>

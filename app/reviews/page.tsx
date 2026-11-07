@@ -4,7 +4,7 @@ import AddressSearch from "../components/AddressSearch";
 import ReviewFeed from "../components/ReviewFeed";
 
 export const metadata: Metadata = {
-  title: "Reviews — RentRant",
+  title: "Reviews · RentRant",
   description:
     "Real reviews of real landlords, pinned to real addresses. Search a place or browse the latest rants.",
 };
@@ -20,7 +20,7 @@ export default function Reviews() {
         </h1>
         <p className="mt-6 text-lg text-ink-soft max-w-2xl rise rise-3">
           Hunt down a specific property, or just scroll and wince. These are a
-          handful of sample rants to show the shape of it — your city&apos;s are
+          handful of sample rants to show the shape of it. Your city&apos;s are
           waiting in the app.
         </p>
 

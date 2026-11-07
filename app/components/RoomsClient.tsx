@@ -190,7 +190,7 @@ export default function RoomsClient() {
           {messages.map((m, i) =>
             m.user === "__system__" ? (
               <p key={i} className="text-center eyebrow text-muted">
-                — {m.text} —
+                {m.text}
               </p>
             ) : (
               <MessageRow key={i} m={m} />

@@ -42,7 +42,7 @@ export const ROOMS: Room[] = [
     online: 9,
     status: "new builds, same old agents",
     messages: [
-      { user: "ancoats_amir", time: "20:11", text: "that new tower by the canal — service charge is more than my student loan" },
+      { user: "ancoats_amir", time: "20:11", text: "that new tower by the canal, service charge is more than my student loan" },
       { user: "rainy_renter", time: "20:14", text: "paper-thin walls. I know my neighbour's entire Spotify history." },
     ],
   },
@@ -104,10 +104,25 @@ export const ROOMS: Room[] = [
     group: "Topics",
     members: 388,
     online: 19,
-    status: "'I'll send someone' — nobody came",
+    status: "'I'll send someone'... nobody came",
     messages: [
       { user: "fedup_fatima", time: "19:48", text: "reported damp in OCTOBER. it is now March. the mushroom has a name now (Gerald)." },
       { user: "handyman_myth", time: "19:50", text: "report it in writing. every time. build the paper trail.", tag: "maintenance-mime" },
+    ],
+  },
+  {
+    id: "who-pays",
+    name: "Who Pays?",
+    group: "Topics",
+    members: 329,
+    online: 14,
+    status: "landlords AND tenants, fight nicely",
+    messages: [
+      { user: "landlord_lenny", time: "18:20", text: "landlord here 👋 tenant set the kitchen alight with a chip pan. now the AGENT has billed ME for the safety check. that right??" },
+      { user: "renter_rosa", time: "18:23", text: "tenant here. the fire repair? that's on your tenant. but the electrical safety check is YOUR legal duty, that's why the agent passed it to you." },
+      { user: "landlord_lenny", time: "18:25", text: "huh. ok that's fairer than I thought. still want it in writing from the agent though." },
+      { user: "deposit_survivor", time: "18:27", text: "always get the split in writing before anyone argues it. works both ways.", tag: "deposit-goblin" },
+      { user: "fairplay_fran", time: "18:30", text: "nice to see a landlord actually ask instead of just charging it. rare W 🦄", tag: "perfect-landlord" },
     ],
   },
   {

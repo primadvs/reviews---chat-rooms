@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "About — RentRant",
+  title: "About · RentRant",
   description:
     "Renting is the biggest cheque you write with the least information. RentRant is how tenants finally compare notes.",
 };
@@ -15,7 +15,7 @@ const beliefs = [
   },
   {
     t: "Good landlords should get the credit",
-    d: "This isn't a wall of hate. The brilliant ones — the Christmas-Eve-boiler-fixers — finally get a place to be recommended by name.",
+    d: "This isn't a wall of hate. The brilliant ones, the Christmas-Eve-boiler-fixers, finally get a place to be recommended by name.",
   },
   {
     t: "Tenants talk. Now it scales.",
@@ -60,7 +60,7 @@ export default function About() {
               You can read a hundred reviews before buying a £9 phone case. You
               can see a restaurant&apos;s hygiene rating from the pavement. But
               hand over a grand a month and a deposit the size of a small car,
-              and you&apos;re flying blind — trusting a glossy listing and a
+              and you&apos;re flying blind, trusting a glossy listing and a
               letting agent whose job is to get you to sign.
             </p>
             <p>
@@ -71,7 +71,7 @@ export default function About() {
               walked out of the door with them.
             </p>
             <p className="text-ink font-semibold">
-              RentRant catches that knowledge before it disappears — and pins it
+              RentRant catches that knowledge before it disappears, and pins it
               to the front door, where the next tenant will actually find it.
             </p>
           </div>
@@ -108,7 +108,7 @@ export default function About() {
               Landlords can&apos;t pay to bury a bad one, and they can&apos;t buy
               a good one either. Anything that crosses into abuse or clearly
               isn&apos;t a genuine tenancy can be reported and comes down. The
-              goal isn&apos;t revenge — it&apos;s a rental market where telling
+              goal isn&apos;t revenge. It&apos;s a rental market where telling
               the truth is finally worth something.
             </p>
           </div>

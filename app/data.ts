@@ -46,7 +46,7 @@ export const REVIEWS: Review[] = [
     town: "London",
     postcode: "W11 4PL",
     stars: 2,
-    body: "Moved out cleaner than a hotel room, but my landlord acted like I'd left behind a toxic waste site. Kept my entire deposit for “microscopic dust” and “bad vibes in the living room.” Had to take him to court just to get back what was mine — because apparently, in his world, security deposits are a retirement plan.",
+    body: "Moved out cleaner than a hotel room, but my landlord acted like I'd left behind a toxic waste site. Kept my entire deposit for “microscopic dust” and “bad vibes in the living room.” Had to take him to court just to get back what was mine. Apparently, in his world, security deposits are a retirement plan.",
     archetype: "deposit-goblin",
   },
   {
@@ -61,21 +61,21 @@ export const REVIEWS: Review[] = [
     town: "Edinburgh",
     postcode: "EH6 5DX",
     stars: 1,
-    body: "Reported the damp in October. By March the mushroom growing behind the sofa was big enough to have a name. Every single call got the same answer — “I'll send someone round.” In eight months, no one ever came round.",
+    body: "Reported the damp in October. By March the mushroom growing behind the sofa was big enough to have a name. Every single call got the same answer: “I'll send someone round.” In eight months, no one ever came round.",
     archetype: "maintenance-mime",
   },
   {
     town: "Manchester",
     postcode: "M1 1JW",
     stars: 5,
-    body: "Boiler packed in on Christmas Eve and he turned up within two hours — with mince pies. Four years in the flat and he never once raised the rent. Genuinely gutted to move away. If you get offered this place, take it.",
+    body: "Boiler packed in on Christmas Eve and he turned up within two hours. With mince pies. Four years in the flat and he never once raised the rent. Genuinely gutted to move away. If you get offered this place, take it.",
     archetype: "perfect-landlord",
   },
   {
     town: "Leeds",
     postcode: "LS1 5JF",
     stars: 3,
-    body: "Honestly fine, mostly. Took about three weeks to sort the shower, which was annoying through a cold snap — but he knocked £50 off the rent for the hassle without me even asking. You could do a lot worse round here.",
+    body: "Honestly fine, mostly. Took about three weeks to sort the shower, which was annoying through a cold snap, but he knocked £50 off the rent for the hassle without me even asking. You could do a lot worse round here.",
   },
   {
     town: "Liverpool",

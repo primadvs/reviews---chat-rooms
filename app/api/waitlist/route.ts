@@ -68,9 +68,9 @@ type Record = {
 
 // Persistence is pluggable via env vars, so the same code works from the first
 // local test through production:
-//   1. Supabase  — set SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY (table: waitlist)
-//   2. Webhook   — set WAITLIST_WEBHOOK_URL (POSTs the JSON record)
-//   3. Dev file  — no env set: appends to .data/waitlist.jsonl (local only)
+//   1. Supabase  - set SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY (table: waitlist)
+//   2. Webhook   - set WAITLIST_WEBHOOK_URL (POSTs the JSON record)
+//   3. Dev file  - no env set: appends to .data/waitlist.jsonl (local only)
 async function persist(record: Record): Promise<void> {
   const supabaseUrl = process.env.SUPABASE_URL;
   const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -103,7 +103,7 @@ async function persist(record: Record): Promise<void> {
     return;
   }
 
-  // Production must have a real store — hosts like Vercel have a read-only
+  // Production must have a real store - hosts like Vercel have a read-only
   // filesystem, so refuse rather than silently lose signups.
   if (process.env.NODE_ENV === "production") {
     throw new Error(
@@ -111,7 +111,7 @@ async function persist(record: Record): Promise<void> {
     );
   }
 
-  // Dev fallback — append one JSON object per line (local only).
+  // Dev fallback - append one JSON object per line (local only).
   const dir = path.join(process.cwd(), ".data");
   await fs.mkdir(dir, { recursive: true });
   await fs.appendFile(path.join(dir, "waitlist.jsonl"), JSON.stringify(record) + "\n", "utf8");

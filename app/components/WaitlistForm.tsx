@@ -67,7 +67,7 @@ export default function WaitlistForm() {
           <h3 className="font-display text-2xl sm:text-3xl mt-3">You&apos;re on the list.</h3>
           <p className="mt-2 text-ink-soft">
             We&apos;re launching campus by campus. Every signup for{" "}
-            <span className="marker">{uni}</span> pushes it up the queue — so send
+            <span className="marker">{uni}</span> pushes it up the queue, so send
             this to everyone you know who rents there.
           </p>
         </div>
@@ -142,7 +142,7 @@ export default function WaitlistForm() {
             )}
           </div>
           <p className="mt-1.5 text-xs text-muted">
-            Not a student? Type your town or city — we open the busiest areas first.
+            Not a student? Type your town or city. We open the busiest areas first.
           </p>
         </div>
 

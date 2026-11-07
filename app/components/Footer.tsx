@@ -19,7 +19,7 @@ export default function Footer() {
             </div>
             <p className="mt-4 text-white/70 leading-relaxed">
               The rental world runs on reviews for everything except the one thing
-              that matters most — the landlord. We&apos;re fixing that.
+              that matters most. The landlord. We&apos;re fixing that.
             </p>
           </div>
 
@@ -30,6 +30,9 @@ export default function Footer() {
             </Link>
             <Link href="/reviews" className="text-white/80 hover:text-yellow font-semibold">
               Reviews
+            </Link>
+            <Link href="/renters-rights" className="text-white/80 hover:text-yellow font-semibold">
+              Renters&apos; rights
             </Link>
             <Link href="/rooms" className="text-white/80 hover:text-yellow font-semibold">
               Rooms
