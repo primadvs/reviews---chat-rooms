@@ -31,6 +31,9 @@ export default function Footer() {
             <Link href="/reviews" className="text-white/80 hover:text-yellow font-semibold">
               Reviews
             </Link>
+            <Link href="/renting" className="text-white/80 hover:text-yellow font-semibold">
+              Renting by city
+            </Link>
             <Link href="/renters-rights" className="text-white/80 hover:text-yellow font-semibold">
               Renters&apos; rights
             </Link>
