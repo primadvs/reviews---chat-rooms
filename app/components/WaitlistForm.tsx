@@ -3,6 +3,7 @@
 import { useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import { UNIVERSITIES } from "../universities";
+import { trackWaitlistConversion } from "../lib/gtag";
 
 type Status = "idle" | "submitting" | "success" | "error";
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -46,6 +47,7 @@ export default function WaitlistForm() {
         setStatus("error");
         return;
       }
+      trackWaitlistConversion();
       setStatus("success");
     } catch {
       setError("Couldn't reach the server. Try again in a moment.");

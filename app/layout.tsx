@@ -3,6 +3,7 @@ import { Bagel_Fat_One, Hanken_Grotesk, Space_Mono } from "next/font/google";
 import "./globals.css";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer";
+import GoogleAds from "./components/GoogleAds";
 
 // preload + metric-matched fallbacks: the fallback occupies the same space as
 // the real face, so swapping in Bagel / Hanken causes no layout shift - the
@@ -123,6 +124,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Nav />
         <main className="flex-1">{children}</main>
         <Footer />
+        <GoogleAds />
       </body>
     </html>
   );
