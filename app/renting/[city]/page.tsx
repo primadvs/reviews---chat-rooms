@@ -60,7 +60,7 @@ export default async function CityPage({ params }: Params) {
         </nav>
         <p className="eyebrow text-ink-soft mt-4 rise rise-1">Renting in {c.region}</p>
         <h1 className="font-display text-[2.5rem] sm:text-5xl lg:text-6xl mt-3 max-w-3xl rise rise-2">
-          {c.name} landlord <span className="marker">reviews</span>.
+          {c.name} landlord <span className="marker">reviews.</span>
         </h1>
         <p className="mt-6 text-lg sm:text-xl text-ink-soft max-w-2xl rise rise-3">{c.intro}</p>
 

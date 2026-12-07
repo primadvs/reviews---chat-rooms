@@ -22,7 +22,7 @@ export default function RentingIndex() {
       <section className="wrap pt-14 pb-10 md:pt-20">
         <p className="eyebrow text-ink-soft rise rise-1">Across the UK</p>
         <h1 className="font-display text-[2.5rem] sm:text-5xl lg:text-6xl mt-4 max-w-3xl rise rise-2">
-          Renting by <span className="marker">city</span>.
+          Renting by <span className="marker">city.</span>
         </h1>
         <p className="mt-6 text-lg sm:text-xl text-ink-soft max-w-2xl rise rise-3">
           Pick your city and read what the last tenants went through. We open

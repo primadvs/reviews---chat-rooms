@@ -59,7 +59,7 @@ export default function LandlordForm() {
           />
           <h3 className="font-display text-2xl sm:text-3xl mt-3">You&apos;re on the founding list.</h3>
           <p className="mt-2 text-ink-soft">
-            We&apos;ll be in touch as RentRant opens in <span className="marker">{area}</span>.
+            We&apos;ll be in touch as RentRant opens in <span className="marker">{area}.</span>
             Founding landlords get listed free while we launch your area.
           </p>
         </div>

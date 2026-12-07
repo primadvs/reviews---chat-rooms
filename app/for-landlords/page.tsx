@@ -18,7 +18,7 @@ export default function ForLandlords() {
             <span className="plate !bg-lime text-xs">Coming soon</span>
           </div>
           <h1 className="font-display text-[2.6rem] sm:text-5xl lg:text-[3.6rem] mt-4 rise rise-2">
-            Landlord listings are <span className="marker">on the way</span>.
+            Landlord listings are <span className="marker">on the way.</span>
           </h1>
           <p className="mt-6 text-lg sm:text-xl text-ink-soft max-w-xl rise rise-3">
             RentRant is launching tenant-side first. Soon, good landlords and agents
