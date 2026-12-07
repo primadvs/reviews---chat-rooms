@@ -213,8 +213,8 @@ export default function RentersRights() {
       <section className="wrap pt-14 pb-10 md:pt-20">
         <p className="eyebrow text-ink-soft rise rise-1">The renters&apos; cheat sheet</p>
         <h1 className="font-display text-[2.5rem] sm:text-5xl lg:text-6xl mt-4 max-w-3xl rise rise-2">
-          Renters&apos; rights &amp; <span className="marker">who pays</span>, in
-          plain English.
+          Renters&apos; rights &amp;{" "}
+          <span className="marker">who pays,</span> in plain English.
         </h1>
         <p className="mt-6 text-lg sm:text-xl text-ink-soft max-w-2xl rise rise-3">
           Deposits, repairs, mould, damage. The stuff landlords count on you not
