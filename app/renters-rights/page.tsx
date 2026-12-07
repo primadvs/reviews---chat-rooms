@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ARTICLES } from "./articles";
 
 export const metadata: Metadata = {
   title: "Renters' rights & who pays: a plain-English UK guide · RentRant",
@@ -222,8 +223,40 @@ export default function RentersRights() {
         </p>
       </section>
 
+      {/* 2026 law change: the deep-dive articles */}
+      <section className="wrap pb-10">
+        <div className="hairline pb-4 mb-7 flex items-baseline gap-3 flex-wrap">
+          <span className="plate !bg-lime text-sm">New for 2026</span>
+          <h2 className="font-display text-2xl sm:text-3xl">
+            The Renters&apos; Rights Act changed everything
+          </h2>
+        </div>
+        <p className="text-ink-soft max-w-2xl mb-6 leading-relaxed">
+          Renting law in England had its biggest shake-up in thirty years in May
+          2026. No-fault evictions are gone, rent rises are capped, and the power
+          tilted your way. Here is what it actually means for you.
+        </p>
+        <div className="grid sm:grid-cols-3 gap-5">
+          {ARTICLES.map((a) => (
+            <Link key={a.slug} href={`/renters-rights/${a.slug}`} className="torn h-full group">
+              <div className="p-6 h-full flex flex-col">
+                <p className="eyebrow text-muted">{a.eyebrow}</p>
+                <h3 className="font-display text-xl mt-2 leading-tight group-hover:underline decoration-yellow decoration-[3px] underline-offset-2">
+                  {a.nav}
+                </h3>
+                <p className="mt-2 text-ink-soft leading-relaxed grow text-[0.95rem]">
+                  {a.takeaways[0]}
+                </p>
+                <span className="mt-4 font-semibold text-ink">Read it →</span>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
       {/* Jump nav */}
       <section className="wrap pb-6">
+        <p className="eyebrow text-ink-soft mb-3">Or jump to the everyday stuff</p>
         <nav className="flex flex-wrap gap-2.5" aria-label="Questions on this page">
           {QAS.map((qa) => (
             <a key={qa.id} href={`#${qa.id}`} className="plate !bg-paper-deep text-sm hover:!bg-yellow">

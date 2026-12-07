@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { CITIES } from "./cities";
+import { ARTICLES } from "./renters-rights/articles";
 
 const SITE_URL = "https://rentrant.co.uk";
 
@@ -20,6 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       path: `/renting/${c.slug}`,
       priority: 0.8,
       changeFrequency: "weekly" as const,
+    })),
+    // Renters' rights deep-dive articles (the "rights" search cluster)
+    ...ARTICLES.map((a) => ({
+      path: `/renters-rights/${a.slug}`,
+      priority: 0.9,
+      changeFrequency: "monthly" as const,
     })),
   ];
 
